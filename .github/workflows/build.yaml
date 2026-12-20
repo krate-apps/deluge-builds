@@ -76,7 +76,7 @@ jobs:
     needs: setup-matrix
     runs-on: ubuntu-latest
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix: ${{ fromJson(needs.setup-matrix.outputs.matrix) }}
     container:
       image: debian:trixie

@@ -15,8 +15,8 @@ The matrix is defined in `matrix.py`:
 
 | Deluge (upstream) | libtorrent-rasterbar | Deluge Git branch / ref                         |
 | ----------------- | -------------------- | ----------------------------------------------- |
-| **2.1.1**         | **2.0.14**           | tag `deluge-2.1.1`                              |
-| **2.2.0**         | **2.0.14**           | tag `deluge-2.2.0`                              |
+| **2.1.1**         | **2.0.16**           | tag `deluge-2.1.1`                              |
+| **2.2.0**         | **2.0.16**           | tag `deluge-2.2.0`                              |
 
 The **Actions** workflow (`.github/workflows/build.yaml`) triggers **only** on **`workflow_dispatch`**: nothing runs on **push** to `main`. From the **Actions** tab, run the workflow and choose **`all`** or a specific version (**`2.1.1`**, **`2.2.0`**, **`latest`**).
 
